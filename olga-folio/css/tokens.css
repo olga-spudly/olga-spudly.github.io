@@ -1,0 +1,112 @@
+/* Design tokens: colours, type, spacing and motion. Change the look of the whole site here. */
+
+:root {
+  /* Signature */
+  --color-coral: #FD636A;          /* lines, dots, markers and fills; too light for text on pale backgrounds */
+  --color-coral-display: #F9525A;  /* large headline text (3:1) */
+  --color-coral-text: #C42F38;     /* small text, links and focus rings (4.5:1) */
+  --color-coral-subtle: rgba(253, 99, 106, 0.08);
+
+  /* Neutrals */
+  --color-bg: #FAFAF8;
+  --color-bg-alt: #F3F2F0;
+  --color-bg-card: #FFFFFF;
+  --color-surface: #EEEDEB;
+  --color-border: #E5E4E2;
+  --color-heading: #1A1A1A;
+  --color-body: #3D3D3D;
+  --color-secondary: #5C5C5A;
+  --color-tertiary: #696967;
+
+  /* Typography */
+  --font-display: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.375rem;
+  --text-3xl: 1.75rem;
+  --text-4xl: 2.375rem;
+  --text-5xl: 3rem;
+  --text-6xl: 4rem;
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.3;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  --tracking-tighter: -0.03em;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.08em;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+  --space-6xl: 12rem;
+
+  /* Layout */
+  --max-width: 1200px;
+  --max-width-narrow: 720px;
+  --max-width-wide: 1400px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #111111;
+    --color-bg-alt: #1A1A1A;
+    --color-bg-card: #1E1E1E;
+    --color-surface: #252525;
+    --color-border: #333333;
+    --color-heading: #F0EFED;
+    --color-body: #C8C8C6;
+    --color-secondary: #ABABA8;
+    --color-tertiary: #949491;
+    --color-coral-display: var(--color-coral);
+    --color-coral-text: var(--color-coral);
+    --color-coral-subtle: rgba(253, 99, 106, 0.12);
+
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --color-bg: #111111;
+  --color-bg-alt: #1A1A1A;
+  --color-bg-card: #1E1E1E;
+  --color-surface: #252525;
+  --color-border: #333333;
+  --color-heading: #F0EFED;
+  --color-body: #C8C8C6;
+  --color-secondary: #ABABA8;
+  --color-tertiary: #949491;
+  --color-coral-display: var(--color-coral);
+  --color-coral-text: var(--color-coral);
+  --color-coral-subtle: rgba(253, 99, 106, 0.12);
+
+  color-scheme: dark;
+}
