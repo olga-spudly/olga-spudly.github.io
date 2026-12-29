@@ -1,0 +1,18 @@
+# Spudly
+
+> Spudly is a free gardening app, now in development. Keep your plants, spaces, seeds and tasks in one place, with sowing advice for your climate.
+
+Spudly is a mobile app for iOS and Android. It is in development and is not available to download yet.
+
+## Features
+
+- Plant guides with sowing advice for your climate
+- A record of your plants, spaces, seeds and supplies
+- Garden tasks
+- Companion plant checker
+- Plant identification from a photo, on your device
+- Available in 23 languages
+
+## Links
+
+- [Spudly website](https://spudly.com.au/)
