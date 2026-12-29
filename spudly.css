@@ -20,6 +20,13 @@ h1 {
   letter-spacing: -0.02em;
 }
 
+h1 img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
 p {
   margin-top: 1rem;
   font-size: 1.25rem;
